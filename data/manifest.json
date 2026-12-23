@@ -1,11 +1,11 @@
 {
   "app": "twstock-web",
-  "updatedAt": "2026-12-22T17:16:43Z",
-  "latestDate": "2026-12-22",
+  "updatedAt": "2026-12-23T15:16:41Z",
+  "latestDate": "2026-12-23",
   "stockCount": 2656,
-  "scanStocks": 2620,
+  "scanStocks": 2621,
   "scanFile": "scan.json.gz",
-  "scanBytes": 16614396,
-  "scanRawBytes": 49930641,
+  "scanBytes": 16616910,
+  "scanRawBytes": 49937831,
   "source": "FinMind history + TWSE/TPEx official daily quotes"
 }
